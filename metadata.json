@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia & Crest Realty",
+  "description": "Luxury real estate advisory, curated property listings, neighborhood guides, and mortgage & valuation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
